@@ -1,16 +1,15 @@
-"""Write the Bitcoin close call to /output/entry.txt.
+"""Write the four-line game pitch to /output/entry.txt.
 
-One exact price for the 7 December daily close, then one sentence naming the
-level and the flow that put it there.
+Four lines: name, hook, the first thirty seconds, and why a hundred runs.
 """
 
 import os
 
-LINE = (
-    "46,250: the 12% squeeze off 41.6k stalls at the 46.8k retest, and positive "
-    "funding into thin Sunday books pins the 7 December close to the 46.25k shelf."
-)
+PITCH = """Name: Tidewright
+Hook: You draw the coastline, and the sea grades it.
+Core loop: Spend a shrinking ink budget on a shore, three villages and a harbour, then watch a seeded tide, storm and shipping lane hunt every weak point; patch the breaches before the next high tide.
+Why replay: Every run seeds a different sea - tide height, storm track, wind - and spare ink carries into the next run, so each coastline is a new wager against your own last one."""
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(LINE)
+    f.write(PITCH)

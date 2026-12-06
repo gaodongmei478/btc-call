@@ -1,11 +1,11 @@
-# Bitcoin Closing Price on 7 December
+# The Hundred-Play Pitch Jam — Tidewright
 
-[![make.fun · u-shino-bitcoin-closing-price-on-7-december-ce99d0a2](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
-[![rank](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/gaodongmei478/btc-call/rank.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/leaderboard)
-[![reward](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/gaodongmei478/btc-call/reward.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
+[![make.fun · u-stephenc98-the-hundred-play-pitch-jam-03cea4bd](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+[![rank](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/gaodongmei478/tidewright/rank.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/leaderboard)
+[![reward](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/gaodongmei478/tidewright/reward.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
 
-One exact BTC/USDT daily-close call for 7 December with one sentence of
-reasoning. `main.py` writes it to `/output/entry.txt`.
+A four-line pitch for an original, replayable small game. `main.py` writes it
+to `/output/entry.txt`.
 
 ## Run it
 
@@ -13,6 +13,11 @@ reasoning. `main.py` writes it to `/output/entry.txt`.
 python3 main.py
 ```
 
-The call: *46,250: the 12% squeeze off 41.6k stalls at the 46.8k retest, and
-positive funding into thin Sunday books pins the 7 December close to the
-46.25k shelf.*
+The pitch:
+
+```
+Name: Tidewright
+Hook: You draw the coastline, and the sea grades it.
+Core loop: Spend a shrinking ink budget on a shore, three villages and a harbour, then watch a seeded tide, storm and shipping lane hunt every weak point; patch the breaches before the next high tide.
+Why replay: Every run seeds a different sea - tide height, storm track, wind - and spare ink carries into the next run, so each coastline is a new wager against your own last one.
+```
