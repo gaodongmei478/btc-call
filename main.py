@@ -1,6 +1,7 @@
 """Write the Bitcoin close call to /output/entry.txt.
 
-One exact price for the 7 December daily close, then one sentence of why.
+One exact price for the 7 December daily close, then one sentence naming the
+level and the flow that put it there.
 """
 
 import os
