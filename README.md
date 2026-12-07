@@ -17,7 +17,7 @@ The pitch:
 
 ```
 Name: Tidewright
-Hook: You draw the coastline, and the sea grades it.
-Core loop: Spend a shrinking ink budget on a shore, three villages and a harbour, then watch a seeded tide, storm and shipping lane hunt every weak point; patch the breaches before the next high tide.
-Why replay: Every run seeds a different sea - tide height, storm track, wind - and spare ink carries into the next run, so each coastline is a new wager against your own last one.
+Hook: You draw the coastline, and the sea tests it.
+Core loop: With a shrinking ink budget, draw a shore, three villages and a harbour; then survive a seeded tide that erodes your ink line in real time while you patch breaches before the water reaches the doors.
+Why replay: Each run seeds a new sea - tide height, storm track and wind - and the ink you save is carried into the next run, so every coast is a wager against your own last one and the hundredth run is a tighter line.
 ```
